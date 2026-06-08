@@ -1,0 +1,9 @@
+/vendor/
+/.env
+/.vscode/
+.idea/
+node_modules/
+uploads/
+*.log
+*.sqlite
+composer.lock

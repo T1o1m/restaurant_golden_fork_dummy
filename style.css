@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; }
+.container { max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+h2 { text-align: center; color: #333; }
+input, textarea, button { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+button { background-color: #27ae60; color: white; border: none; cursor: pointer; }
+button:hover { background-color: #219150; }
+.success { color: green; text-align: center; }
+.error { color: red; text-align: center; }
+
+/* Admin Table */
+.admin-container { max-width: 900px; margin: auto; background: white; padding: 20px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+th { background-color: #333; color: white; }
+.delete-btn { color: red; text-decoration: none; font-weight: bold; }
